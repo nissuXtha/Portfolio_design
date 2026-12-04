@@ -88,7 +88,7 @@ export default function ContactSection() {
 
   return (
     <section id="contact" className="section ct-shell">
-      <div className="ct-container">
+      <div className="ct-container responsive-shell">
         <div className="ct-hero-block">
           <span className="ct-kicker">GET IN TOUCH</span>
           <h2 className="ct-heading">

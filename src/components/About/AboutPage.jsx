@@ -80,7 +80,7 @@ export default function AboutPage() {
   return (
     <>
       <section id="about" className="section about-shell">
-        <div className="about-split">
+        <div className="about-split responsive-shell">
           {/* Centered Kinetic Role List */}
           <div className="about-left" aria-label="Roles and Disciplines">
             <ul className="role-list">

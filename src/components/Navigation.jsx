@@ -20,7 +20,7 @@ export default function Navigation() {
   }, [])
 
   return (
-    <header className="nav">
+    <header className="nav desktop-top-nav">
       <a
         className="nav__monogram nav__item"
         href="#home"

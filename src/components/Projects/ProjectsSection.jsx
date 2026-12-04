@@ -58,7 +58,7 @@ export default function ProjectsSection() {
 
   return (
     <section id="projects" className="section proj-frame-section">
-      <div className="proj-stage-wrap">
+      <div className="proj-stage-wrap responsive-shell">
         <div className="proj-dark-frame">
           <span className="proj-accent-tl" aria-hidden="true" />
 

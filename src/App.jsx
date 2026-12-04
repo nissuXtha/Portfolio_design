@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
 import Navigation from './components/Navigation.jsx'
+import BottomDock from './components/BottomDock.jsx'
 import Hero from './components/Hero.jsx'
 import AboutPage from './components/About/AboutPage.jsx'
 import ProjectsSection from './components/Projects/ProjectsSection.jsx'
@@ -22,6 +23,7 @@ export default function App() {
   return (
     <>
       <Navigation />
+      <BottomDock />
       <main>
         <Hero />
         <AboutPage />

@@ -116,6 +116,79 @@ a { color: inherit; text-decoration: none; }
   color: #3b2618;
 }
 
+.mobile-bottom-dock {
+  display: none;
+}
+
+@media (max-width: 1180px) {
+  .responsive-shell {
+    width: 100%;
+    max-width: 520px;
+    margin-inline: auto;
+    padding-bottom: calc(88px + env(safe-area-inset-bottom, 16px));
+  }
+
+  .hero-intro-overlay.responsive-shell {
+    width: 100%;
+    max-width: 520px;
+  }
+
+  .about-split.responsive-shell,
+  .proj-stage-wrap.responsive-shell,
+  .ct-container.responsive-shell {
+    max-width: 520px;
+  }
+
+  .desktop-top-nav {
+    display: none;
+  }
+
+  .mobile-bottom-dock {
+    position: fixed;
+    left: 50%;
+    bottom: max(14px, env(safe-area-inset-bottom, 0px));
+    z-index: 60;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(1rem, 4vw, 1.75rem);
+    width: fit-content;
+    max-width: calc(100% - 2rem);
+    padding: 0.85rem 1.5rem;
+    border-radius: 999px;
+    background: #0d0c09;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+    transform: translateX(-50%);
+  }
+
+  .mobile-bottom-dock a {
+    position: relative;
+    padding-bottom: 4px;
+    color: #f9f6ee;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-decoration: none;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  .mobile-bottom-dock .is-active {
+    color: #ffffff;
+  }
+
+  .mobile-bottom-dock .is-active::after {
+    position: absolute;
+    right: 0;
+    bottom: -2px;
+    left: 0;
+    height: 3px;
+    border-radius: 2px;
+    background: #fdc52f;
+    content: "";
+  }
+}
+
 /* ── Hero ─────────────────────────────────────────────── */
 .hero {
   position: relative; overflow: hidden;
@@ -244,4 +317,24 @@ a { color: inherit; text-decoration: none; }
 .nav__center > :nth-child(3) { animation-delay: .26s; }
 .nav__center > :nth-child(4) { animation-delay: .34s; }
 @media (prefers-reduced-motion: reduce) { .nav__item { animation: none; } }
+
+@media (min-width: 901px) and (max-width: 1180px) {
+  .hero-intro-overlay.responsive-shell {
+    right: auto;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 360px) {
+  .mobile-bottom-dock {
+    gap: 0.7rem;
+    padding-inline: 1rem;
+  }
+
+  .mobile-bottom-dock a {
+    font-size: 0.68rem;
+    letter-spacing: 0.06em;
+  }
+}
 

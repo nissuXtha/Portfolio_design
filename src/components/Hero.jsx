@@ -18,7 +18,7 @@ export default function Hero() {
 
       <Scene3D />
 
-      <div className="hero-intro-overlay">
+      <div className="hero-intro-overlay responsive-shell">
         <span className="hero-eyebrow">NISHAN SHRESTHA · NISSU XTHA</span>
         <p className="hero-pitch">
           Creative developer building interactive web, 3D &amp; full-stack products.
