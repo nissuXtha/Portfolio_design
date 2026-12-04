@@ -1,12 +1,16 @@
-import { Suspense } from 'react'
+import { Suspense, useEffect, useState } from 'react'
 import { Canvas, useThree } from '@react-three/fiber'
 import * as THREE from 'three'
 import Character from './Character.jsx'
 import MiniKeyboard from './MiniKeyboard/MiniKeyboard.jsx'
 
+const COMPACT_VIEWPORT_QUERY =
+  '(max-width: 768px), (max-width: 1180px) and (orientation: portrait)'
+
 function CharacterDiorama() {
   const { size } = useThree()
-  const narrowDesktop = size.width >= 720 && size.width < 1200
+  const isCompactViewport = window.matchMedia(COMPACT_VIEWPORT_QUERY).matches
+  const narrowDesktop = !isCompactViewport && size.width >= 720 && size.width < 1200
   const shiftLeft = size.width >= 1200 ? -0.35 : narrowDesktop ? -0.75 : 0
 
   return (
@@ -14,6 +18,21 @@ function CharacterDiorama() {
       <Character />
     </group>
   )
+}
+
+function DesktopMiniKeyboard() {
+  const [isDesktop, setIsDesktop] = useState(() =>
+    !window.matchMedia(COMPACT_VIEWPORT_QUERY).matches
+  )
+
+  useEffect(() => {
+    const mediaQuery = window.matchMedia(COMPACT_VIEWPORT_QUERY)
+    const updateIsDesktop = (event) => setIsDesktop(!event.matches)
+    mediaQuery.addEventListener('change', updateIsDesktop)
+    return () => mediaQuery.removeEventListener('change', updateIsDesktop)
+  }, [])
+
+  return isDesktop ? <MiniKeyboard /> : null
 }
 
 export default function Scene3D() {
@@ -32,7 +51,7 @@ export default function Scene3D() {
       <directionalLight position={[4, 2, 3]} intensity={0.35} color="#fff1c2" />
       <Suspense fallback={null}>
         <CharacterDiorama />
-        <MiniKeyboard />
+        <DesktopMiniKeyboard />
       </Suspense>
     </Canvas>
   )

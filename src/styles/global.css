@@ -120,7 +120,7 @@ a { color: inherit; text-decoration: none; }
   display: none;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 768px), (max-width: 1180px) and (orientation: portrait) {
   .responsive-shell {
     width: 100%;
     max-width: 520px;
@@ -264,7 +264,7 @@ a { color: inherit; text-decoration: none; }
   box-shadow: 0 8px 18px rgba(20, 20, 20, 0.28);
   transform: translateY(-2px);
 }
-@media (min-width: 1025px) {
+@media (min-width: 1025px) and (orientation: landscape) {
   .scene3d { width: 108% !important; right: auto; transform: translateX(-8vw); }
 }
 
@@ -280,7 +280,7 @@ a { color: inherit; text-decoration: none; }
   .nav__monogram { display: none; }
   .hero__dashes { left: 5%; top: 30%; width: 7%; }
 }
-@media (max-width: 900px) {
+@media (max-width: 900px), (max-width: 1180px) and (orientation: portrait) {
   .hero {
     height: auto;
     min-height: 100vh;
@@ -327,6 +327,21 @@ a { color: inherit; text-decoration: none; }
   .mobile-bottom-dock a {
     font-size: 0.68rem;
     letter-spacing: 0.06em;
+  }
+}
+
+@media (max-width: 768px), (max-width: 1180px) and (orientation: portrait) {
+  .hero-intro-overlay.responsive-shell {
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero-pitch {
+    text-align: center;
+  }
+
+  .hero-cta-btn {
+    align-self: center;
   }
 }
 

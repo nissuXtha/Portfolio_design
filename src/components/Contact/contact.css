@@ -254,7 +254,7 @@
   color: #52525b;
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 1024px), (max-width: 1180px) and (orientation: portrait) {
   .ct-links-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
