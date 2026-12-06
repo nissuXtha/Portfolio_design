@@ -70,6 +70,18 @@ const SOCIAL_LINKS = [
       </svg>
     ),
   },
+  {
+    id: 'facebook',
+    label: 'FACEBOOK',
+    handle: 'Nishan Shrestha',
+    href: 'https://www.facebook.com/nishan.shrestha.65822/',
+    logoSrc: '/logos/removed_bg_facebook.png',
+    defaultIcon: (
+      <svg viewBox="0 0 24 24" aria-hidden="true" className="ct-icon">
+        <path d="M14 8h3V4h-3c-3.31 0-6 2.69-6 6v2H5v4h3v6h4v-6h3l1-4h-4v-2c0-1.1.9-2 2-2z" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+    ),
+  },
 ]
 
 export default function ContactSection() {
@@ -101,8 +113,18 @@ export default function ContactSection() {
           </p>
 
           <div className="ct-cta-row">
-            <a href={`mailto:${EMAIL_ADDRESS}`} className="ct-primary-btn">
-              SAY HELLO ↗
+            <a
+              href="/Resume/NishanShresthaResume.pdf"
+              className="ct-primary-btn"
+              download
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Download resume"
+            >
+              Resume
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M10 3v10m0 0 4-4m-4 4-4-4M4 16h12" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
             </a>
             <button type="button" className="ct-copy-btn" onClick={handleCopyEmail}>
               {copied ? 'COPIED TO CLIPBOARD ✓' : EMAIL_ADDRESS.toUpperCase()}

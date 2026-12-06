@@ -12,7 +12,11 @@ export default function Navigation() {
       .map((item) => document.getElementById(item.id))
       .filter(Boolean)
     const io = new IntersectionObserver(
-      (entries) => entries.forEach((e) => e.isIntersecting && setActive(e.target.id)),
+      (entries) => entries.forEach((e) => {
+        if (!e.isIntersecting) return
+        setActive(e.target.id)
+        select(e.target.id)
+      }),
       { rootMargin: '-45% 0px -50% 0px' }
     )
     els.forEach((el) => io.observe(el))
@@ -20,7 +24,7 @@ export default function Navigation() {
   }, [])
 
   return (
-    <header className="nav desktop-top-nav">
+    <header className="nav desktop-top-nav" data-section={activeSection}>
       <a
         className="nav__monogram nav__item"
         href="#home"
@@ -45,6 +49,20 @@ export default function Navigation() {
           </a>
         ))}
       </nav>
+
+      <a
+        className="nav__item nav-resume"
+        href="/Resume/NishanShresthaResume.pdf"
+        download
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Download resume"
+      >
+        Resume
+        <svg viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M10 3v10m0 0 4-4m-4 4-4-4M4 16h12" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+      </a>
     </header>
   )
 }

@@ -3,7 +3,7 @@
   --brand-cream: #faf7ef;
   --brand-ink: #141414;
   --brand-muted: #6e6a63;
-  --brand-ghost: #4a463f;
+  --brand-ghost: #7a7468;
 }
 
 .about-shell {
@@ -102,7 +102,7 @@
 }
 
 .about-shell.is-in .role-title {
-  color: #4a463f;
+  color: var(--brand-ghost);
 }
 
 .role-item.is-active .role-title,
@@ -262,7 +262,7 @@
 
   .about-split {
     grid-template-columns: 1fr;
-    gap: 2rem;
+    gap: 1.25rem;
   }
 
   .about-left {

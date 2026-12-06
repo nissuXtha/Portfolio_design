@@ -196,10 +196,10 @@ export default function MiniKeyboard({ active = true, onAction }) {
 
     const desktop = size.width > 720
     const scale = desktop
-      ? 0.19
+      ? 0.17
       : THREE.MathUtils.clamp(viewport.width * 0.013, 0.1, 0.11)
     const positionX = desktop
-      ? viewport.width / 2 - scale * 2.5 - 0.56
+      ? viewport.width / 2 - scale * 2.5 - 0.4
       : viewport.width / 2 - scale * 2.5 - 0.55
     const positionY = desktop ? -0.78 : -viewport.height * 0.19 - scale * 0.4 + 0.27
     const positionZ = desktop ? 0.85 : 0.75

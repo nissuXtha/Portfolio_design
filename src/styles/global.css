@@ -68,6 +68,39 @@ a { color: inherit; text-decoration: none; }
   font-size: clamp(9px, 1.25vw, 13px); font-weight: 500;
   letter-spacing: 0.16em; text-transform: uppercase;
 }
+.nav-resume {
+  --bg: #FDC52F;
+  --fg: #141413;
+  --shadow: #141413;
+  position: absolute; right: clamp(18px, 2.8vw, 26px); top: 50%; translate: 0 -50%;
+  z-index: 2;
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  padding: 0.6rem 1rem;
+  font: 600 0.72rem/1 Poppins, sans-serif;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  background: var(--bg);
+  color: var(--fg);
+  border: 2px solid #141413;
+  border-radius: 999px;
+  box-shadow: 3px 3px 0 var(--shadow);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.nav-resume:hover { transform: translate(-2px, -2px); box-shadow: 5px 5px 0 var(--shadow); }
+.nav-resume:active { transform: translate(2px, 2px); box-shadow: 0 0 0 var(--shadow); }
+.nav-resume svg { width: 0.9rem; height: 0.9rem; }
+.nav-resume:hover svg { animation: resume-dl 0.7s ease-in-out infinite; }
+@keyframes resume-dl { 50% { transform: translateY(3px); } }
+
+[data-section="home"] .nav-resume,
+[data-section="projects"] .nav-resume {
+  --bg: #141413;
+  --fg: #FDC52F;
+  --shadow: #fff3c4;
+}
+@media (prefers-reduced-motion: reduce) {
+  .nav-resume:hover svg { animation: none; }
+}
 .nav__link {
   position: relative;
   display: inline-flex;
@@ -123,20 +156,20 @@ a { color: inherit; text-decoration: none; }
 @media (max-width: 768px), (max-width: 1180px) and (orientation: portrait) {
   .responsive-shell {
     width: 100%;
-    max-width: 520px;
+    max-width: clamp(520px, 80vw, 760px);
     margin-inline: auto;
     padding-bottom: calc(88px + env(safe-area-inset-bottom, 16px));
   }
 
   .hero-intro-overlay.responsive-shell {
     width: 100%;
-    max-width: 520px;
+    max-width: clamp(520px, 80vw, 760px);
   }
 
   .about-split.responsive-shell,
   .proj-stage-wrap.responsive-shell,
   .ct-container.responsive-shell {
-    max-width: 520px;
+    max-width: clamp(520px, 80vw, 760px);
   }
 
   .desktop-top-nav {
@@ -285,15 +318,14 @@ a { color: inherit; text-decoration: none; }
     height: auto;
     min-height: 100vh;
     min-height: 100svh;
+    justify-content: center;
   }
   .scene3d {
     position: relative !important;
     inset: auto;
-    flex: 0 0 62vh;
-    flex: 0 0 62svh;
+    flex: 0 0 clamp(18.75rem, 46svh, 35rem);
     width: 100%;
-    height: 62vh !important;
-    height: 62svh !important;
+    height: clamp(18.75rem, 46svh, 35rem) !important;
   }
   .hero-intro-overlay {
     position: relative;
