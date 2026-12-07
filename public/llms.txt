@@ -1,0 +1,33 @@
+# Nishan Shrestha (Nissu Xtha)
+
+> Creative developer, designer, and builder based in Lalitpur, Nepal. BSc CSIT undergraduate at Tribhuvan University, creating interactive web, 3D, and full-stack projects.
+
+Portfolio: https://nishanshrestha2007.com.np/
+
+## About
+
+Nishan works across creative development, UI/UX and brand identity, product prototyping, visual storytelling, illustration, and defensive security. His tools and technologies include React, Three.js, JavaScript, Python, C, C++, SQL, Linux, Figma, After Effects, and Vite.
+
+## Featured work
+
+- **Gunaso** — Civic-tech concept for organizing community feedback and routing issues.
+- **NotesUp** — A focused workspace concept for notes, tasks, and ideas.
+- **Bookverse** — A book discovery and reading experience.
+- **Promptgram** — Reusable prompt blocks organized into AI workflows.
+
+Project showcases are on the [portfolio projects section](https://nishanshrestha2007.com.np/#projects). Live demos and source repository links are not currently published there.
+
+## Portfolio sections
+
+- [Home](https://nishanshrestha2007.com.np/#home)
+- [About](https://nishanshrestha2007.com.np/#about)
+- [Projects](https://nishanshrestha2007.com.np/#projects)
+- [Contact](https://nishanshrestha2007.com.np/#contact)
+- [Resume](https://nishanshrestha2007.com.np/Resume/NishanShresthaResume.pdf)
+
+## Contact and profiles
+
+- Email: [reachnishanshrestha@gmail.com](mailto:reachnishanshrestha@gmail.com)
+- [GitHub](https://github.com/nissuXtha)
+- [LinkedIn](https://www.linkedin.com/in/nishan-shrestha-40ab4b386/)
+- [Instagram](https://www.instagram.com/nissu_xtha99/)
