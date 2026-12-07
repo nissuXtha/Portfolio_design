@@ -1,4 +1,4 @@
-# Nishan Shrestha — Nissu Xtha
+Nishan Shrestha - Nissu Xtha
 
 > Personal portfolio of Nishan Shrestha, a BSc CSIT student exploring software development, UI/UX design, artificial intelligence, and cybersecurity.
 
@@ -37,7 +37,7 @@ An ongoing project exploring digital note-taking and organization.
 
 Sagarmatha College of Science and Technology  
 Tribhuvan University  
-BSc CSIT — 5th Semester
+BSc CSIT - 5th Semester
 
 ## Contact and Profiles
 
