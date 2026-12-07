@@ -1,0 +1,45 @@
+# General search engine crawlers
+User-agent: *
+Allow: /
+
+# OpenAI - AI search
+User-agent: OAI-SearchBot
+Allow: /
+
+# OpenAI - model training
+User-agent: GPTBot
+Allow: /
+
+# OpenAI - user-requested page fetching
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic - AI search
+User-agent: Claude-SearchBot
+Allow: /
+
+# Anthropic - model training
+User-agent: ClaudeBot
+Allow: /
+
+# Anthropic - user-requested fetching
+User-agent: Claude-User
+Allow: /
+
+# Legacy Anthropic crawler name
+User-agent: Claude-Web
+Allow: /
+
+# Google AI
+User-agent: Google-Extended
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Sitemap
+Sitemap: https://nishanshrestha2007.com.np/sitemap.xml
