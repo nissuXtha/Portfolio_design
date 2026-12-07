@@ -1,33 +1,52 @@
-# Nishan Shrestha (Nissu Xtha)
+# Nishan Shrestha — Nissu Xtha
 
-> Creative developer, designer, and builder based in Lalitpur, Nepal. BSc CSIT undergraduate at Tribhuvan University, creating interactive web, 3D, and full-stack projects.
-
-Portfolio: https://nishanshrestha2007.com.np/
+> Personal portfolio of Nishan Shrestha, a BSc CSIT student exploring software development, UI/UX design, artificial intelligence, and cybersecurity.
 
 ## About
 
-Nishan works across creative development, UI/UX and brand identity, product prototyping, visual storytelling, illustration, and defensive security. His tools and technologies include React, Three.js, JavaScript, Python, C, C++, SQL, Linux, Figma, After Effects, and Vite.
+Nishan Shrestha, also known as Nissu Xtha, is a Bachelor of Science in Computer Science and Information Technology (BSc CSIT) student at Sagarmatha College of Science and Technology, affiliated with Tribhuvan University, Nepal.
 
-## Featured work
+He is interested in building creative digital experiences and developing practical skills in web development, UI/UX, AI, and cybersecurity.
 
-- **Gunaso** — Civic-tech concept for organizing community feedback and routing issues.
-- **NotesUp** — A focused workspace concept for notes, tasks, and ideas.
-- **Bookverse** — A book discovery and reading experience.
-- **Promptgram** — Reusable prompt blocks organized into AI workflows.
+## Portfolio
 
-Project showcases are on the [portfolio projects section](https://nishanshrestha2007.com.np/#projects). Live demos and source repository links are not currently published there.
+- Website: [https://nishanshrestha2007.com.np/](https://nishanshrestha2007.com.np/)
+- GitHub: [https://github.com/nissuXtha](https://github.com/nissuXtha)
 
-## Portfolio sections
+## Projects
 
-- [Home](https://nishanshrestha2007.com.np/#home)
-- [About](https://nishanshrestha2007.com.np/#about)
-- [Projects](https://nishanshrestha2007.com.np/#projects)
-- [Contact](https://nishanshrestha2007.com.np/#contact)
-- [Resume](https://nishanshrestha2007.com.np/Resume/NishanShresthaResume.pdf)
+### Nissu Xtha Portfolio
 
-## Contact and profiles
+Personal portfolio showcasing Nishan's work, interests, and experiments with interactive web design and 3D elements.
 
-- Email: [reachnishanshrestha@gmail.com](mailto:reachnishanshrestha@gmail.com)
-- [GitHub](https://github.com/nissuXtha)
-- [LinkedIn](https://www.linkedin.com/in/nishan-shrestha-40ab4b386/)
-- [Instagram](https://www.instagram.com/nissu_xtha99/)
+### Gunaso
+
+An ongoing project focused on making pothole reporting more accessible.
+
+### NotesUp
+
+An ongoing project exploring digital note-taking and organization.
+
+## Areas of Interest
+
+- Frontend and backend web development
+- React and modern JavaScript
+- UI/UX design
+- Artificial intelligence
+- Cybersecurity and ethical hacking
+- Creative development and interactive experiences
+
+## Education
+
+- Sagarmatha College of Science and Technology
+- Tribhuvan University
+- BSc CSIT — 5th Semester
+
+## Contact and Profiles
+
+- Portfolio: [https://nishanshrestha2007.com.np/](https://nishanshrestha2007.com.np/)
+- GitHub: [https://github.com/nissuXtha](https://github.com/nissuXtha)
+
+## Content Usage
+
+This website provides publicly accessible information about Nishan's portfolio, projects, and professional interests. Refer to the website's robots.txt for crawler preferences.
