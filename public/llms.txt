@@ -10,21 +10,18 @@ He is interested in building creative digital experiences and developing practic
 
 ## Portfolio
 
-- Website: [https://nishanshrestha2007.com.np/](https://nishanshrestha2007.com.np/)
-- GitHub: [https://github.com/nissuXtha](https://github.com/nissuXtha)
+- Website: https://nishanshrestha2007.com.np/
+- GitHub: https://github.com/nissuXtha
 
 ## Projects
 
 ### Nissu Xtha Portfolio
-
 Personal portfolio showcasing Nishan's work, interests, and experiments with interactive web design and 3D elements.
 
 ### Gunaso
-
 An ongoing project focused on making pothole reporting more accessible.
 
 ### NotesUp
-
 An ongoing project exploring digital note-taking and organization.
 
 ## Areas of Interest
@@ -38,14 +35,14 @@ An ongoing project exploring digital note-taking and organization.
 
 ## Education
 
-- Sagarmatha College of Science and Technology
-- Tribhuvan University
-- BSc CSIT — 5th Semester
+Sagarmatha College of Science and Technology  
+Tribhuvan University  
+BSc CSIT — 5th Semester
 
 ## Contact and Profiles
 
-- Portfolio: [https://nishanshrestha2007.com.np/](https://nishanshrestha2007.com.np/)
-- GitHub: [https://github.com/nissuXtha](https://github.com/nissuXtha)
+- Portfolio: https://nishanshrestha2007.com.np/
+- GitHub: https://github.com/nissuXtha
 
 ## Content Usage
 
